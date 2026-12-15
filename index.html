@@ -484,6 +484,100 @@
             color: var(--accent);
         }
 
+        
+/* Featured CarePlus project */
+
+.project-featured {
+    grid-column: 1 / -1;
+}
+
+.careplus-visual {
+    padding: 30px;
+    background:
+        radial-gradient(circle at 90% 10%, rgba(255,139,61,.15), transparent 35%),
+        #15191a;
+    border-bottom: 1px solid var(--border);
+}
+
+.careplus-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.careplus-tag {
+    font-family: var(--mono);
+    font-size: .72rem;
+    color: var(--accent);
+    letter-spacing: 1px;
+}
+
+.careplus-dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+}
+
+.careplus-metric {
+    background: #202628;
+    border: 1px solid #343b3e;
+    border-radius: 7px;
+    padding: 19px;
+}
+
+.careplus-metric small {
+    display: block;
+    color: var(--muted);
+    font-size: .72rem;
+    margin-bottom: 9px;
+}
+
+.careplus-metric strong {
+    display: block;
+    font-size: clamp(1rem, 2.5vw, 1.65rem);
+    color: var(--text);
+    letter-spacing: -1px;
+}
+
+.careplus-metric strong.highlight {
+    color: var(--accent);
+}
+
+.careplus-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.careplus-bottom span {
+    color: var(--muted);
+    font-size: .75rem;
+}
+
+@media (max-width: 650px) {
+    .project-featured {
+        grid-column: auto;
+    }
+
+    .careplus-visual {
+        padding: 18px;
+    }
+
+    .careplus-dashboard {
+        gap: 8px;
+    }
+
+    .careplus-metric {
+        padding: 12px 8px;
+    }
+}
+
         /* Education */
 
         #education {
@@ -1145,6 +1239,112 @@
                         </div>
                     </article>
 
+
+<!-- Featured Project 3: CarePlus -->
+
+<article class="project-card project-featured reveal">
+
+    <div class="careplus-visual">
+
+        <div class="careplus-top">
+            <span class="careplus-tag">
+                CAREPLUS / ANALYTICS DASHBOARD
+            </span>
+
+            <span class="careplus-tag">
+                5-DAY TEAM PROJECT
+            </span>
+        </div>
+
+        <div class="careplus-dashboard">
+
+            <div class="careplus-metric">
+                <small>Verified Revenue</small>
+                <strong class="highlight">₹83,825</strong>
+            </div>
+
+            <div class="careplus-metric">
+                <small>Validation</small>
+                <strong>3 Sources</strong>
+            </div>
+
+            <div class="careplus-metric">
+                <small>Analytics</small>
+                <strong>ML + GenAI</strong>
+            </div>
+
+        </div>
+
+        <div class="careplus-bottom">
+            <span>
+                <i class="fa-solid fa-database accent"></i>
+                SQL + Pandas + Python
+            </span>
+
+            <span>
+                <i class="fa-solid fa-chart-line accent"></i>
+                Data-driven Decisions
+            </span>
+        </div>
+
+    </div>
+
+    <div class="project-body">
+
+        <span class="project-number">PROJECT / 03 — FEATURED</span>
+
+        <h3>CarePlus: Pharmacy Sales, Billing & Customer Review Analytics</h3>
+
+        <p>
+            A pharmacy owner had a year of billing records he couldn't
+            trust: the totals didn't match the bank, and some bills
+            were written twice. In this 5-day team project, we turned
+            that data into three actionable business decisions.
+        </p>
+
+        <p>
+            We used SQL to identify duplicate bills, incorrect
+            quantities, missing ages and inconsistent payment methods.
+            Pandas helped clean the data. We then validated the results
+            by obtaining the same revenue total of
+            <strong class="accent">₹83,825</strong> independently
+            through Python, SQL and Pandas.
+        </p>
+
+        <p>
+            Using the cleaned data, we created visualizations and
+            developed machine learning models to predict bill amounts,
+            predict customer payment methods and group customers by
+            purchasing behaviour. We also integrated GenAI to analyze
+            customer reviews and generate customer messages, verifying
+            its responses against actual project data.
+        </p>
+
+        <div class="tech-stack">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Pandas</span>
+            <span>Matplotlib</span>
+            <span>Seaborn</span>
+            <span>Scikit-learn</span>
+            <span>Machine Learning</span>
+            <span>GenAI</span>
+            <span>SQLite</span>
+        </div>
+
+        <a class="project-link"
+           href="https://github.com/sriram-s17/CarePlusPharmacyProject"
+           target="_blank" rel="noopener noreferrer">
+
+            <i class="fa-brands fa-github"></i>
+            Explore Project on GitHub
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+        </a>
+
+    </div>
+
+</article>
                 </div>
             </div>
         </section>
